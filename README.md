@@ -3,6 +3,7 @@
 Master the Intersection.
 
 link - https://raviipariharr.github.io/road-rush/
+
 Signal Rush is a neon-styled arcade traffic-management game. Control the signals at a busy four-way intersection, keep vehicles moving safely, build combos and try to beat your best score as traffic gets more demanding.
 Gameplay
 Traffic approaches the intersection from different directions. You control the traffic signals and decide when each side can move. Keep an eye on waiting traffic, avoid crashes and prevent the junction from becoming gridlocked.
